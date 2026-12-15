@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="100%" height="100%" fill="#f3e9d2"/>
+<text x="410" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#4a3520">ARA 523 Estudos — revisões por dia</text>
+<text x="410" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#7a5c33">carga dos próximos 14 dias a partir de 2026-12-15 (demo, algoritmo SM-2)</text>
+<line x1="60" y1="300" x2="780" y2="300" stroke="#4a3520" stroke-width="2"/>
+<rect x="70.0" y="70.0" width="40.0" height="230.0" fill="#b3402e"/>
+<text x="90.0" y="64.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">6</text>
+<text x="90.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">15/12</text>
+<rect x="120.0" y="261.7" width="40.0" height="38.3" fill="#2e6f5e"/>
+<text x="140.0" y="255.7" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">1</text>
+<text x="140.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">16/12</text>
+<rect x="170.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="190.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="190.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">17/12</text>
+<rect x="220.0" y="261.7" width="40.0" height="38.3" fill="#2e6f5e"/>
+<text x="240.0" y="255.7" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">1</text>
+<text x="240.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">18/12</text>
+<rect x="270.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="290.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="290.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">19/12</text>
+<rect x="320.0" y="261.7" width="40.0" height="38.3" fill="#2e6f5e"/>
+<text x="340.0" y="255.7" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">1</text>
+<text x="340.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">20/12</text>
+<rect x="370.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="390.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="390.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">21/12</text>
+<rect x="420.0" y="261.7" width="40.0" height="38.3" fill="#2e6f5e"/>
+<text x="440.0" y="255.7" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">1</text>
+<text x="440.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">22/12</text>
+<rect x="470.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="490.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="490.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">23/12</text>
+<rect x="520.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="540.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="540.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">24/12</text>
+<rect x="570.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="590.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="590.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">25/12</text>
+<rect x="620.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="640.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="640.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">26/12</text>
+<rect x="670.0" y="261.7" width="40.0" height="38.3" fill="#2e6f5e"/>
+<text x="690.0" y="255.7" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">1</text>
+<text x="690.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">27/12</text>
+<rect x="720.0" y="300.0" width="40.0" height="0.0" fill="#2e6f5e"/>
+<text x="740.0" y="294.0" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3520">0</text>
+<text x="740.0" y="318" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c33">28/12</text>
+<text x="410" y="342" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#7a5c33">vermelho = hoje (inclui atrasados) · gerado pelo próprio código do agente</text>
+</svg>
