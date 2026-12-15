@@ -1,0 +1,122 @@
+[
+  {
+    "frente": "Capital da Austrália?",
+    "verso": "Camberra",
+    "tema": "Geografia",
+    "facilidade": 2.6,
+    "intervalo_dias": 16,
+    "repeticoes": 3,
+    "vencimento": "2026-12-13",
+    "revisoes": 3
+  },
+  {
+    "frente": "Derivada de x³?",
+    "verso": "3x²",
+    "tema": "Matemática",
+    "facilidade": 2.5,
+    "intervalo_dias": 6,
+    "repeticoes": 2,
+    "vencimento": "2026-12-15",
+    "revisoes": 2
+  },
+  {
+    "frente": "Fórmula da fotossíntese (resumo)?",
+    "verso": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+    "tema": "Biologia",
+    "facilidade": 2.36,
+    "intervalo_dias": 6,
+    "repeticoes": 2,
+    "vencimento": "2026-12-14",
+    "revisoes": 4
+  },
+  {
+    "frente": "Past tense de 'to teach'?",
+    "verso": "taught",
+    "tema": "Inglês",
+    "facilidade": 2.7,
+    "intervalo_dias": 24,
+    "repeticoes": 4,
+    "vencimento": "2026-12-20",
+    "revisoes": 4
+  },
+  {
+    "frente": "Ano da Proclamação da República no Brasil?",
+    "verso": "1889",
+    "tema": "História",
+    "facilidade": 2.5,
+    "intervalo_dias": 1,
+    "repeticoes": 1,
+    "vencimento": "2026-12-15",
+    "revisoes": 1
+  },
+  {
+    "frente": "Raiz quadrada de 144?",
+    "verso": "12",
+    "tema": "Matemática",
+    "facilidade": 2.8,
+    "intervalo_dias": 38,
+    "repeticoes": 5,
+    "vencimento": "2027-01-05",
+    "revisoes": 5
+  },
+  {
+    "frente": "Organela que produz ATP?",
+    "verso": "Mitocôndria",
+    "tema": "Biologia",
+    "facilidade": 2.5,
+    "intervalo_dias": 0,
+    "repeticoes": 0,
+    "vencimento": "2026-12-15",
+    "revisoes": 0
+  },
+  {
+    "frente": "Rio mais extenso do Brasil?",
+    "verso": "Amazonas",
+    "tema": "Geografia",
+    "facilidade": 2.6,
+    "intervalo_dias": 6,
+    "repeticoes": 2,
+    "vencimento": "2026-12-18",
+    "revisoes": 2
+  },
+  {
+    "frente": "Quem escreveu Dom Casmurro?",
+    "verso": "Machado de Assis",
+    "tema": "Literatura",
+    "facilidade": 2.5,
+    "intervalo_dias": 0,
+    "repeticoes": 0,
+    "vencimento": "2026-12-16",
+    "revisoes": 0
+  },
+  {
+    "frente": "Símbolo químico do ouro?",
+    "verso": "Au",
+    "tema": "Química",
+    "facilidade": 2.36,
+    "intervalo_dias": 15,
+    "repeticoes": 3,
+    "vencimento": "2026-12-15",
+    "revisoes": 5
+  },
+  {
+    "frente": "Tradução de 'however'?",
+    "verso": "no entanto / porém",
+    "tema": "Inglês",
+    "facilidade": 2.5,
+    "intervalo_dias": 6,
+    "repeticoes": 2,
+    "vencimento": "2026-12-22",
+    "revisoes": 2
+  },
+  {
+    "frente": "Teorema de Pitágoras?",
+    "verso": "a² = b² + c²",
+    "tema": "Matemática",
+    "facilidade": 2.6,
+    "intervalo_dias": 16,
+    "repeticoes": 3,
+    "vencimento": "2026-12-27",
+    "revisoes": 3
+  }
+]

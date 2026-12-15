@@ -1,0 +1,102 @@
+{
+  "questoes": [
+    {
+      "pergunta": "Qual organela produz ATP?",
+      "tema": "Biologia",
+      "alternativas": [
+        "Ribossomo",
+        "Mitocôndria",
+        "Lisossomo",
+        "Vacúolo"
+      ],
+      "correta": 1
+    },
+    {
+      "pergunta": "Derivada de x²?",
+      "tema": "Matemática",
+      "alternativas": [
+        "x",
+        "2x",
+        "x²/2",
+        "2"
+      ],
+      "correta": 1
+    },
+    {
+      "pergunta": "Capital da Austrália?",
+      "tema": "Geografia",
+      "alternativas": [
+        "Sydney",
+        "Perth",
+        "Camberra",
+        "Melbourne"
+      ],
+      "correta": 2
+    },
+    {
+      "pergunta": "pH de uma solução neutra?",
+      "tema": "Química",
+      "alternativas": [
+        "0",
+        "1",
+        "7",
+        "14"
+      ],
+      "correta": 2
+    },
+    {
+      "pergunta": "Cruzamento Aa × Aa: proporção fenotípica?",
+      "tema": "Biologia",
+      "alternativas": [
+        "1:1",
+        "3:1",
+        "9:3:3:1",
+        "1:2:1"
+      ],
+      "correta": 1
+    },
+    {
+      "pergunta": "Log₂ 32 = ?",
+      "tema": "Matemática",
+      "alternativas": [
+        "4",
+        "5",
+        "6",
+        "16"
+      ],
+      "correta": 1
+    },
+    {
+      "pergunta": "Maior bioma brasileiro?",
+      "tema": "Geografia",
+      "alternativas": [
+        "Cerrado",
+        "Caatinga",
+        "Amazônia",
+        "Pampa"
+      ],
+      "correta": 2
+    },
+    {
+      "pergunta": "Ligação entre H e O na água?",
+      "tema": "Química",
+      "alternativas": [
+        "Iônica",
+        "Covalente",
+        "Metálica",
+        "Van der Waals"
+      ],
+      "correta": 1
+    }
+  ],
+  "respostas": [
+    1,
+    1,
+    0,
+    2,
+    1,
+    0,
+    2,
+    3
+  ]
+}
